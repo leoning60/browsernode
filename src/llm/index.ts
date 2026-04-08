@@ -5,6 +5,7 @@
 
 // Chat models
 export { ChatAnthropic } from "./anthropic/chat";
+export { ChatMiniMax } from "./minimax/chat";
 // export { ChatAnthropicBedrock } from "./aws/chatAnthropic";
 // export { ChatAWSBedrock } from "./aws/chatBedrock";
 export { ChatAzureOpenAI } from "./azure/chat";

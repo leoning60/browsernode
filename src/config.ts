@@ -161,6 +161,10 @@ class Config {
 		return process.env.ANTHROPIC_API_KEY || "";
 	}
 
+	get minimaxApiKey(): string {
+		return process.env.MINIMAX_API_KEY || "";
+	}
+
 	get googleApiKey(): string {
 		return process.env.GOOGLE_API_KEY || "";
 	}
